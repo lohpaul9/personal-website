@@ -1,0 +1,3 @@
+- wait - does this mean that my files are no longer served as just mds and I have to edit html directly? It should be a requirement to have it that I only need to edit a single source of truth
+- always test your frontend code after writing it by inspecting the website
+- always visually inspect your work after writing code

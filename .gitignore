@@ -1,0 +1,6 @@
+node_modules/
+dist/
+.claude/
+resume.pdf
+Sketchy_Business_draft.pdf
+screenshot*.png
